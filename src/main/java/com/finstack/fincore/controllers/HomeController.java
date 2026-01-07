@@ -1,6 +1,4 @@
 package com.finstack.fincore.controllers;
-
-import com.finstack.fincore.model.User;
 import com.finstack.fincore.service.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
@@ -17,7 +15,7 @@ public class HomeController {
     private UserService userService;
 
     @RequestMapping("/home")
-    public ResponseEntity<User> showHome() {
-        return ResponseEntity.ok(userService.getUser());
+    public String showHome() {
+        return "Welcome to Fincore!";
     }
 }
