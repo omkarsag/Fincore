@@ -53,7 +53,7 @@ public class UserController {
         return ResponseEntity.ok(users);
     }
 
-    //Creaete User
+    //create User
     @PostMapping
     public ResponseEntity<User> createUser(@RequestBody(required = false) User user) {
         User savedUser = userService.createUser(user);
